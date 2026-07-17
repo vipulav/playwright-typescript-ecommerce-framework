@@ -4,7 +4,7 @@ export class BasePage{
     readonly page: Page
 
     constructor(page:Page){
-        this.page = page;
+        this.page = page;  
 
     }
     async click(locator:Locator):Promise<void>
