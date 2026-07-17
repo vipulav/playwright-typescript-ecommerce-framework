@@ -1,38 +1,52 @@
-import https from 'https';
+import { parsePlaywrightReport } from "./report-parser";
+import { getGitHubInfo } from "./github";
+import { buildSlackMessage } from "./slack-builder";
 
-const webhook = process.env.SLACK_WEBHOOK_URL;
+async function sendSlackNotification() {
 
-if (!webhook) {
-    throw new Error('SLACK_WEBHOOK_URL is not defined.');
+    const report = parsePlaywrightReport();
+
+    const github = getGitHubInfo();
+
+    const payload = buildSlackMessage(
+        github,
+        report
+    );
+
+    const webhook = process.env.SLACK_WEBHOOK_URL;
+
+    if (!webhook) {
+
+        throw new Error(
+            "SLACK_WEBHOOK_URL not found."
+        );
+
+    }
+
+    const response = await fetch(webhook, {
+
+        method: "POST",
+
+        headers: {
+
+            "Content-Type":"application/json"
+
+        },
+
+        body: JSON.stringify(payload)
+
+    });
+
+    if (!response.ok) {
+
+        throw new Error(
+            `Slack Error ${response.status}`
+        );
+
+    }
+
+    console.log("✅ Slack notification sent.");
+
 }
 
-const payload = JSON.stringify({
-    text: '✅ Playwright GitHub Action completed successfully!'
-});
-
-const url = new URL(webhook);
-
-const options: https.RequestOptions = {
-    hostname: url.hostname,
-    path: `${url.pathname}${url.search}`,
-    method: 'POST',
-    headers: {
-        'Content-Type': 'application/json',
-        'Content-Length': Buffer.byteLength(payload)
-    }
-};
-
-const req = https.request(options, (res) => {
-    console.log(`Slack response: ${res.statusCode}`);
-
-    res.on('data', (chunk) => {
-        console.log(chunk.toString());
-    });
-});
-
-req.on('error', (error: Error) => {
-    console.error('Slack notification failed:', error.message);
-});
-
-req.write(payload);
-req.end();
+sendSlackNotification().catch(console.error);
