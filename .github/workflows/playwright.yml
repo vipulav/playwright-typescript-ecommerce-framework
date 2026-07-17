@@ -29,3 +29,8 @@ jobs:
         name: playwright-report
         path: playwright-report/
         retention-days: 30
+    - name: Send Slack Notification
+      if: always()
+      run: npx tsx scripts/slack-report.ts
+      env:
+        SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
