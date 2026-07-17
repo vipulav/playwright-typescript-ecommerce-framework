@@ -36,7 +36,7 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run Regression Tests
-        run: npx playwright test --grep "@regression"
+        run: npx playwright test
 
       - name: Upload Playwright Report
         if: always()
