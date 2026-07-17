@@ -4,7 +4,7 @@ import { BasePage } from "./BasePage";
 
 
 
-export class LoginPage extends BasePage{  
+export class LoginPage extends BasePage{            
     //readonly page : Page
     readonly loginTextfield : Locator;
     readonly loginPasswordTextField : Locator;
