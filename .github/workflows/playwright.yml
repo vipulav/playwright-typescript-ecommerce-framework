@@ -1,4 +1,4 @@
-name: Playwright Tests
+name: Smoke Suite - Push Validation
 on:
   push:
     branches: [ main, master ]
@@ -6,12 +6,19 @@ on:
     branches: [ main, master ]
 jobs:
   test:
+    name: Run Smoke Suite
     timeout-minutes: 60
     runs-on: ubuntu-latest
     env: 
       BASE_URL: ${{secrets.BASE_URL}}
-      USER_EMAIL: ${{secrets.USER_EMAIL}}
-      USER_PASSWORD: ${{secrets.USER_PASSWORD}}
+      USER_EMAIL_1: ${{ secrets.USER_EMAIL_1 }}
+      USER_PASSWORD_1: ${{ secrets.USER_PASSWORD_1 }}
+      USER_EMAIL_2: ${{ secrets.USER_EMAIL_2 }}
+      USER_PASSWORD_2: ${{ secrets.USER_PASSWORD_2 }}
+      USER_EMAIL_3: ${{ secrets.USER_EMAIL_3 }}
+      USER_PASSWORD_3: ${{ secrets.USER_PASSWORD_3 }}
+      USER_EMAIL_4: ${{ secrets.USER_EMAIL_4 }}
+      USER_PASSWORD_4: ${{ secrets.USER_PASSWORD_4 }}
     steps:
     - uses: actions/checkout@v4
     - uses: actions/setup-node@v4
@@ -21,7 +28,7 @@ jobs:
       run: npm ci
     - name: Install Playwright Browsers
       run: npx playwright install --with-deps
-    - name: Run Playwright tests
+    - name: Run Smoke Suite
       run: npx playwright test
     - uses: actions/upload-artifact@v4
       if: ${{ !cancelled() }}
