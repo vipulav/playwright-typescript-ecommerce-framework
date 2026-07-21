@@ -1,6 +1,7 @@
 import { Locator, Page, expect} from '@playwright/test';
+import { RandomNumberGenerator } from '../helper/RandomNumberGenerator';
 
-export class BasePage{
+export class BasePage {
     readonly page: Page
 
     constructor(page:Page){

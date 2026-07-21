@@ -8,6 +8,7 @@ export interface GitHubInfo {
     commitSha: string;
     runnerOS: string;
     runUrl: string;
+    suiteName: string;
 }
 
 export function getGitHubInfo(): GitHubInfo {
@@ -20,6 +21,8 @@ export function getGitHubInfo(): GitHubInfo {
     const runNumber = process.env.GITHUB_RUN_NUMBER ?? "";
     const commitSha = process.env.GITHUB_SHA ?? "";
     const runnerOS = process.env.RUNNER_OS ?? "Windows";
+    const suiteName =
+    process.env.SUITE_NAME ?? "Unknown";
 
     const server = process.env.GITHUB_SERVER_URL ?? "https://github.com";
 
@@ -37,6 +40,7 @@ export function getGitHubInfo(): GitHubInfo {
         runNumber,
         commitSha: commitSha.substring(0, 7),
         runnerOS,
+        suiteName,
         runUrl
     };
 }

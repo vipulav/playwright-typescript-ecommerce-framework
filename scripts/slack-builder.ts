@@ -25,9 +25,10 @@ export function buildSlackMessage(
                         type: "header",
                         text: {
                             type: "plain_text",
-                            text: report.failed > 0
-                                ? "🚨 Nightly Regression Failed"
-                                : "🚀 Nightly Regression Passed"
+                            text:
+                            report.failed > 0
+                            ? `🚨 ${github.suiteName} Suite Failed`
+                            : `🚀 ${github.suiteName} Suite Passed`
                         }
                     },
 

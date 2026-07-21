@@ -15,8 +15,14 @@ jobs:
 
     env:
       BASE_URL: ${{ secrets.BASE_URL }}
-      USER_EMAIL: ${{ secrets.USER_EMAIL }}
-      USER_PASSWORD: ${{ secrets.USER_PASSWORD }}
+      USER_EMAIL_1: ${{ secrets.USER_EMAIL_1 }}
+      USER_PASSWORD_1: ${{ secrets.USER_PASSWORD_1 }}
+      USER_EMAIL_2: ${{ secrets.USER_EMAIL_2 }}
+      USER_PASSWORD_2: ${{ secrets.USER_PASSWORD_2 }}
+      USER_EMAIL_3: ${{ secrets.USER_EMAIL_3 }}
+      USER_PASSWORD_3: ${{ secrets.USER_PASSWORD_3 }}
+      USER_EMAIL_4: ${{ secrets.USER_EMAIL_4 }}
+      USER_PASSWORD_4: ${{ secrets.USER_PASSWORD_4 }}
 
     steps:
       - name: Checkout Repository
@@ -35,7 +41,7 @@ jobs:
         run: npx playwright install --with-deps
 
       - name: Run Regression Suite
-        run: npx playwright test
+        run: npx playwright test /tests/RegressionTestSuite.spec.ts
 
       - name: Upload HTML Report
         if: always()
@@ -65,6 +71,7 @@ jobs:
         if: always()
         run: npx tsx scripts/slack-report.ts
         env:
+          SUITE_NAME: Regression
           SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
 
           GITHUB_REPOSITORY: ${{ github.repository }}

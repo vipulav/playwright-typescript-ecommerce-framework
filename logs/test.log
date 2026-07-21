@@ -1,0 +1,229 @@
+2026-07-21T06:51:54.479Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:51:54.513Z [INFO] Cart Page loaded successfully
+2026-07-21T06:51:54.513Z [INFO] Clicking Checkout button
+2026-07-21T06:51:54.623Z [INFO] Checkout button clicked
+2026-07-21T06:51:54.623Z [INFO] Entering payment details
+2026-07-21T06:51:54.844Z [INFO] Applying coupon
+2026-07-21T06:51:55.062Z [INFO] Selecting country
+2026-07-21T06:51:55.595Z [INFO] Country selected successfully
+2026-07-21T06:51:55.604Z [INFO] Placing order
+2026-07-21T06:51:55.673Z [INFO] Order placed successfully
+2026-07-21T06:52:01.906Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:52:01.915Z [INFO] Cart Page loaded successfully
+2026-07-21T06:52:02.033Z [INFO] Deleting product from cart
+2026-07-21T06:52:02.110Z [INFO] Product deleted from cart
+2026-07-21T06:52:04.780Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:52:04.788Z [INFO] Cart Page loaded successfully
+2026-07-21T06:52:06.356Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:52:06.363Z [INFO] Cart Page loaded successfully
+2026-07-21T06:52:06.363Z [INFO] Clicking Checkout button
+2026-07-21T06:52:06.543Z [INFO] Checkout button clicked
+2026-07-21T06:52:06.543Z [INFO] Waiting for Checkout Page to load
+2026-07-21T06:52:06.563Z [INFO] Checkout Page loaded successfully
+2026-07-21T06:52:06.563Z [INFO] Verifying checkout page elements
+2026-07-21T06:52:06.606Z [INFO] All checkout elements are visible
+2026-07-21T06:52:11.656Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:52:11.665Z [INFO] Cart Page loaded successfully
+2026-07-21T06:52:11.666Z [INFO] Clicking Checkout button
+2026-07-21T06:52:11.766Z [INFO] Checkout button clicked
+2026-07-21T06:52:11.766Z [INFO] Waiting for Checkout Page to load
+2026-07-21T06:52:11.774Z [INFO] Checkout Page loaded successfully
+2026-07-21T06:52:11.775Z [INFO] Entering country name
+2026-07-21T06:52:11.830Z [INFO] Verifying country suggestion dropdown is visible
+2026-07-21T06:52:12.265Z [INFO] Country suggestion dropdown displayed successfully
+2026-07-21T06:52:12.265Z [INFO] Selecting country from dropdown
+2026-07-21T06:52:12.366Z [INFO] Country selected successfully
+2026-07-21T06:52:15.299Z [INFO] Clicking Checkout button
+2026-07-21T06:52:15.431Z [INFO] Checkout button clicked
+2026-07-21T06:52:15.431Z [INFO] Entering country name
+2026-07-21T06:52:15.477Z [INFO] Selecting country from dropdown
+2026-07-21T06:52:15.947Z [INFO] Country selected successfully
+2026-07-21T06:52:15.948Z [INFO] Verifying Place Order button
+2026-07-21T06:52:15.959Z [INFO] Clicking Place Order button
+2026-07-21T06:52:16.271Z [INFO] Place Order button clicked successfully
+2026-07-21T06:52:16.670Z [INFO] Clicking Checkout button
+2026-07-21T06:52:20.793Z [INFO] Clicking Checkout button
+2026-07-21T06:52:20.944Z [INFO] Checkout button clicked
+2026-07-21T06:52:20.944Z [INFO] Entering country name
+2026-07-21T06:52:20.977Z [INFO] Selecting country from dropdown
+2026-07-21T06:52:21.492Z [INFO] Country selected successfully
+2026-07-21T06:52:21.493Z [INFO] Verifying Place Order button
+2026-07-21T06:52:21.509Z [INFO] Clicking Place Order button
+2026-07-21T06:52:21.605Z [INFO] Place Order button clicked successfully
+2026-07-21T06:55:53.877Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:55:53.886Z [INFO] Cart Page loaded successfully
+2026-07-21T06:55:53.887Z [INFO] Clicking Checkout button
+2026-07-21T06:55:54.007Z [INFO] Checkout button clicked
+2026-07-21T06:55:54.008Z [INFO] Entering payment details
+2026-07-21T06:55:54.119Z [INFO] Applying coupon
+2026-07-21T06:55:54.183Z [INFO] Selecting country
+2026-07-21T06:55:54.658Z [INFO] Country selected successfully
+2026-07-21T06:55:54.665Z [INFO] Placing order
+2026-07-21T06:55:54.724Z [INFO] Order placed successfully
+2026-07-21T06:56:16.047Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:56:16.051Z [INFO] Cart Page loaded successfully
+2026-07-21T06:56:16.101Z [INFO] Deleting product from cart
+2026-07-21T06:56:16.166Z [INFO] Product deleted from cart
+2026-07-21T06:56:20.887Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:56:20.892Z [INFO] Cart Page loaded successfully
+2026-07-21T06:56:20.920Z [INFO] Verifying Checkout button visibility
+2026-07-21T06:56:20.929Z [INFO] Deleting product from cart
+2026-07-21T06:56:20.989Z [INFO] Product deleted from cart
+2026-07-21T06:56:26.093Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:56:26.098Z [INFO] Cart Page loaded successfully
+2026-07-21T06:56:26.098Z [INFO] Clicking Checkout button
+2026-07-21T06:56:26.259Z [INFO] Checkout button clicked
+2026-07-21T06:56:26.259Z [INFO] Waiting for Checkout Page to load
+2026-07-21T06:56:26.264Z [INFO] Checkout Page loaded successfully
+2026-07-21T06:56:26.264Z [INFO] Verifying checkout page elements
+2026-07-21T06:56:26.311Z [INFO] All checkout elements are visible
+2026-07-21T06:56:30.726Z [INFO] Waiting for Cart Page to load
+2026-07-21T06:56:30.730Z [INFO] Cart Page loaded successfully
+2026-07-21T06:56:30.730Z [INFO] Clicking Checkout button
+2026-07-21T06:56:30.870Z [INFO] Checkout button clicked
+2026-07-21T06:56:30.870Z [INFO] Waiting for Checkout Page to load
+2026-07-21T06:56:30.876Z [INFO] Checkout Page loaded successfully
+2026-07-21T06:56:30.876Z [INFO] Entering country name
+2026-07-21T06:56:30.899Z [INFO] Verifying country suggestion dropdown is visible
+2026-07-21T06:56:31.299Z [INFO] Country suggestion dropdown displayed successfully
+2026-07-21T06:56:31.299Z [INFO] Selecting country from dropdown
+2026-07-21T06:56:31.380Z [INFO] Country selected successfully
+2026-07-21T06:56:36.593Z [INFO] Clicking Checkout button
+2026-07-21T06:56:36.732Z [INFO] Checkout button clicked
+2026-07-21T06:56:36.732Z [INFO] Entering country name
+2026-07-21T06:56:36.749Z [INFO] Selecting country from dropdown
+2026-07-21T06:56:37.222Z [INFO] Country selected successfully
+2026-07-21T06:56:37.222Z [INFO] Verifying Place Order button
+2026-07-21T06:56:37.238Z [INFO] Clicking Place Order button
+2026-07-21T06:56:37.365Z [INFO] Place Order button clicked successfully
+2026-07-21T06:56:42.088Z [INFO] Clicking Checkout button
+2026-07-21T06:56:42.274Z [INFO] Checkout button clicked
+2026-07-21T06:56:42.275Z [INFO] Waiting for Checkout Page to load
+2026-07-21T06:56:42.280Z [INFO] Checkout Page loaded successfully
+2026-07-21T06:56:42.280Z [INFO] Entering country name
+2026-07-21T06:56:42.302Z [INFO] Selecting country from dropdown
+2026-07-21T06:56:42.773Z [INFO] Country selected successfully
+2026-07-21T06:56:42.774Z [INFO] Verifying Place Order button
+2026-07-21T06:56:42.789Z [INFO] Clicking Place Order button
+2026-07-21T06:56:42.880Z [INFO] Place Order button clicked successfully
+2026-07-21T06:56:47.611Z [INFO] Clicking Checkout button
+2026-07-21T06:56:47.768Z [INFO] Checkout button clicked
+2026-07-21T06:56:47.768Z [INFO] Entering country name
+2026-07-21T06:56:47.829Z [INFO] Selecting country from dropdown
+2026-07-21T06:56:48.367Z [INFO] Country selected successfully
+2026-07-21T06:56:48.367Z [INFO] Verifying Place Order button
+2026-07-21T06:56:48.383Z [INFO] Clicking Place Order button
+2026-07-21T06:56:48.447Z [INFO] Place Order button clicked successfully
+2026-07-21T07:35:14.723Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:35:14.748Z [INFO] Cart Page loaded successfully
+2026-07-21T07:35:14.749Z [INFO] Clicking Checkout button
+2026-07-21T07:35:26.146Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:35:26.200Z [INFO] Cart Page loaded successfully
+2026-07-21T07:35:26.226Z [INFO] Deleting product from cart
+2026-07-21T07:35:26.311Z [INFO] Product deleted from cart
+2026-07-21T07:35:29.480Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:35:29.523Z [INFO] Cart Page loaded successfully
+2026-07-21T07:35:31.192Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:35:31.205Z [INFO] Cart Page loaded successfully
+2026-07-21T07:35:31.206Z [INFO] Clicking Checkout button
+2026-07-21T07:35:31.367Z [INFO] Checkout button clicked
+2026-07-21T07:35:37.662Z [INFO] Clicking Checkout button
+2026-07-21T07:35:39.865Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:35:39.889Z [INFO] Cart Page loaded successfully
+2026-07-21T07:35:39.891Z [INFO] Clicking Checkout button
+2026-07-21T07:35:40.072Z [INFO] Checkout button clicked
+2026-07-21T07:35:42.357Z [INFO] Clicking Checkout button
+2026-07-21T07:35:42.524Z [INFO] Checkout button clicked
+2026-07-21T07:35:43.455Z [INFO] Order Confirmation Message:  Thankyou for the order. 
+2026-07-21T07:35:45.867Z [INFO] Clicking Checkout button
+2026-07-21T07:35:46.021Z [INFO] Checkout button clicked
+2026-07-21T07:35:46.819Z [INFO] Opening Order History Page
+2026-07-21T07:35:46.944Z [INFO] Order History Page Opened
+2026-07-21T07:36:14.552Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:36:14.571Z [INFO] Cart Page loaded successfully
+2026-07-21T07:36:14.572Z [INFO] Clicking Checkout button
+2026-07-21T07:36:14.689Z [INFO] Checkout button clicked
+2026-07-21T07:36:15.629Z [INFO] Order Confirmation Message:  Thankyou for the order. 
+2026-07-21T07:36:15.714Z [INFO] Opening Order History Page
+2026-07-21T07:36:15.793Z [INFO] Order History Page Opened
+2026-07-21T07:36:37.710Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:36:37.727Z [INFO] Cart Page loaded successfully
+2026-07-21T07:36:37.761Z [INFO] Deleting product from cart
+2026-07-21T07:36:37.842Z [INFO] Product deleted from cart
+2026-07-21T07:36:43.124Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:36:43.142Z [INFO] Cart Page loaded successfully
+2026-07-21T07:36:43.176Z [INFO] Verifying Checkout button visibility
+2026-07-21T07:36:43.211Z [INFO] Deleting product from cart
+2026-07-21T07:36:43.319Z [INFO] Product deleted from cart
+2026-07-21T07:36:48.708Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:36:48.729Z [INFO] Cart Page loaded successfully
+2026-07-21T07:36:48.730Z [INFO] Clicking Checkout button
+2026-07-21T07:36:48.851Z [INFO] Checkout button clicked
+2026-07-21T07:36:54.191Z [INFO] Waiting for Cart Page to load
+2026-07-21T07:36:54.203Z [INFO] Cart Page loaded successfully
+2026-07-21T07:36:54.203Z [INFO] Clicking Checkout button
+2026-07-21T07:36:54.329Z [INFO] Checkout button clicked
+2026-07-21T07:36:59.920Z [INFO] Clicking Checkout button
+2026-07-21T07:37:00.071Z [INFO] Checkout button clicked
+2026-07-21T07:37:00.934Z [INFO] Order Confirmation Message:  Thankyou for the order. 
+2026-07-21T07:37:06.215Z [INFO] Clicking Checkout button
+2026-07-21T07:37:06.407Z [INFO] Checkout button clicked
+2026-07-21T07:37:07.250Z [INFO] Order Confirmation Message:  Thankyou for the order. 
+2026-07-21T07:37:13.697Z [INFO] Clicking Checkout button
+2026-07-21T07:37:13.929Z [INFO] Checkout button clicked
+2026-07-21T07:37:14.769Z [INFO] Opening Order History Page
+2026-07-21T07:37:14.897Z [INFO] Order History Page Opened
+2026-07-21T08:53:38.870Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:53:38.886Z [INFO] Cart Page loaded successfully
+2026-07-21T08:53:38.886Z [INFO] Clicking Checkout button
+2026-07-21T08:53:39.011Z [INFO] Checkout button clicked
+2026-07-21T08:53:49.434Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:53:49.444Z [INFO] Cart Page loaded successfully
+2026-07-21T08:53:49.519Z [INFO] Deleting product from cart
+2026-07-21T08:53:49.600Z [INFO] Product deleted from cart
+2026-07-21T08:53:54.222Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:53:54.228Z [INFO] Cart Page loaded successfully
+2026-07-21T08:53:54.228Z [INFO] Clicking Checkout button
+2026-07-21T08:53:54.290Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:53:54.296Z [INFO] Cart Page loaded successfully
+2026-07-21T08:53:54.350Z [INFO] Verifying Checkout button visibility
+2026-07-21T08:53:54.364Z [INFO] Checkout button clicked
+2026-07-21T08:53:54.366Z [INFO] Deleting product from cart
+2026-07-21T08:53:54.430Z [INFO] Product deleted from cart
+2026-07-21T08:53:59.474Z [INFO] Clicking Checkout button
+2026-07-21T08:53:59.478Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:53:59.486Z [INFO] Cart Page loaded successfully
+2026-07-21T08:53:59.486Z [INFO] Clicking Checkout button
+2026-07-21T08:54:01.539Z [INFO] Checkout button clicked
+2026-07-21T08:54:01.569Z [INFO] Checkout button clicked
+2026-07-21T08:54:07.512Z [INFO] Clicking Checkout button
+2026-07-21T08:54:07.804Z [INFO] Checkout button clicked
+2026-07-21T08:54:11.566Z [INFO] Clicking Checkout button
+2026-07-21T08:54:11.733Z [INFO] Checkout button clicked
+2026-07-21T08:56:13.575Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:56:13.593Z [INFO] Cart Page loaded successfully
+2026-07-21T08:56:13.593Z [INFO] Clicking Checkout button
+2026-07-21T08:56:13.790Z [INFO] Checkout button clicked
+2026-07-21T08:56:20.314Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:56:20.337Z [INFO] Cart Page loaded successfully
+2026-07-21T08:56:20.358Z [INFO] Deleting product from cart
+2026-07-21T08:56:20.443Z [INFO] Product deleted from cart
+2026-07-21T08:56:22.896Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:56:22.905Z [INFO] Cart Page loaded successfully
+2026-07-21T08:56:22.954Z [INFO] Verifying Checkout button visibility
+2026-07-21T08:56:22.962Z [INFO] Deleting product from cart
+2026-07-21T08:56:23.034Z [INFO] Product deleted from cart
+2026-07-21T08:56:23.127Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:56:23.139Z [INFO] Cart Page loaded successfully
+2026-07-21T08:56:23.140Z [INFO] Clicking Checkout button
+2026-07-21T08:56:23.339Z [INFO] Checkout button clicked
+2026-07-21T08:56:25.658Z [INFO] Waiting for Cart Page to load
+2026-07-21T08:56:25.675Z [INFO] Cart Page loaded successfully
+2026-07-21T08:56:25.675Z [INFO] Clicking Checkout button
+2026-07-21T08:56:25.846Z [INFO] Checkout button clicked
+2026-07-21T08:56:27.485Z [INFO] Clicking Checkout button
+2026-07-21T08:56:27.591Z [INFO] Checkout button clicked
+2026-07-21T08:56:28.125Z [INFO] Clicking Checkout button
+2026-07-21T08:56:28.310Z [INFO] Checkout button clicked
+2026-07-21T08:56:31.320Z [INFO] Clicking Checkout button
+2026-07-21T08:56:31.445Z [INFO] Checkout button clicked
